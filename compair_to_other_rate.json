@@ -1,15 +1,15 @@
 {
-  "timestamp": "28-Nov-2026 04:17 PM",
+  "timestamp": "29-Nov-2026 10:20 AM",
   "sources": [
     {
       "name": "Tanishq",
       "rate_per_gram": 11770,
-      "note": "stale: live fetch failed on 28-Nov-2026 04:17 PM, showing last known rate from 28-Nov-2026 02:19 PM; stale: live fetch failed on 28-Nov-2026 02:19 PM, showing last known rate from 28-Nov-2026 12:18 PM",
+      "note": "stale: live fetch failed on 29-Nov-2026 10:20 AM, showing last known rate from 28-Nov-2026 04:17 PM; stale: live fetch failed on 28-Nov-2026 04:17 PM, showing last known rate from 28-Nov-2026 02:19 PM; stale: live fetch failed on 28-Nov-2026 02:19 PM, showing last known rate from 28-Nov-2026 12:18 PM",
       "scope": "national"
     },
     {
       "name": "ABP Live",
-      "rate_per_gram": 11507.4,
+      "rate_per_gram": 11548.3,
       "note": "converted from per-10g",
       "scope": "city"
     },
