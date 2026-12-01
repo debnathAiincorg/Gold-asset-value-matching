@@ -1,9 +1,9 @@
 {
-  "timestamp": "01-Dec-2026 10:18 AM",
+  "timestamp": "01-Dec-2026 12:18 PM",
   "sources": [
     {
       "name": "Tanishq",
-      "rate_per_gram": 11695,
+      "rate_per_gram": 11600,
       "note": null,
       "scope": "national"
     },
@@ -15,7 +15,7 @@
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 11644,
+      "rate_per_gram": 11550,
       "note": null,
       "scope": "city"
     },
