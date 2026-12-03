@@ -3,6 +3,5 @@
   "karat": "22K",
   "weight_grams": 1,
   "rate_inr": 11805,
-  "is_stale": true,
-  "stale_reason": "Live fetch failed on 2026-12-03; showing last known rate from 2026-12-03"
+  "is_stale": false
 }
