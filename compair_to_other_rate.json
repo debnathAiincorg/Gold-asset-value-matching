@@ -1,9 +1,9 @@
 {
-  "timestamp": "04-Dec-2026 02:16 PM",
+  "timestamp": "04-Dec-2026 04:17 PM",
   "sources": [
     {
       "name": "Tanishq",
-      "rate_per_gram": 11850,
+      "rate_per_gram": 11705,
       "note": null,
       "scope": "national"
     },
