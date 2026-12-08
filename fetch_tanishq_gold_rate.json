@@ -1,8 +1,7 @@
 {
-  "date_fetched": "2026-12-07",
+  "date_fetched": "2026-12-08",
   "karat": "22K",
   "weight_grams": 1,
-  "rate_inr": 12045,
-  "is_stale": true,
-  "stale_reason": "Live fetch failed on 2026-12-08; showing last known rate from 2026-12-07"
+  "rate_inr": 12060,
+  "is_stale": false
 }
