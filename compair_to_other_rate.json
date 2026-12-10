@@ -1,10 +1,10 @@
 {
-  "timestamp": "10-Dec-2026 12:16 PM",
+  "timestamp": "10-Dec-2026 02:19 PM",
   "sources": [
     {
       "name": "Tanishq",
       "rate_per_gram": 12075,
-      "note": null,
+      "note": "stale: live fetch failed on 10-Dec-2026 02:19 PM, showing last known rate from 10-Dec-2026 12:16 PM",
       "scope": "national"
     },
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 12009,
+      "rate_per_gram": 12025,
       "note": null,
       "scope": "city"
     },
