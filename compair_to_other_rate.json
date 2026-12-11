@@ -1,5 +1,5 @@
 {
-  "timestamp": "11-Dec-2026 04:17 PM",
+  "timestamp": "12-Dec-2026 12:05 AM",
   "sources": [
     {
       "name": "Tanishq",
@@ -10,7 +10,7 @@
     {
       "name": "ABP Live",
       "rate_per_gram": 11919.7,
-      "note": "stale: live fetch failed on 11-Dec-2026 04:17 PM, showing last known rate from 11-Dec-2026 02:17 PM; stale: live fetch failed on 11-Dec-2026 02:17 PM, showing last known rate from 11-Dec-2026 12:15 PM; stale: live fetch failed on 11-Dec-2026 12:15 PM, showing last known rate from 11-Dec-2026 10:19 AM; stale: live fetch failed on 11-Dec-2026 10:19 AM, showing last known rate from 10-Dec-2026 10:42 PM; converted from per-10g",
+      "note": "stale: live fetch failed on 12-Dec-2026 12:05 AM, showing last known rate from 11-Dec-2026 04:17 PM; stale: live fetch failed on 11-Dec-2026 04:17 PM, showing last known rate from 11-Dec-2026 02:17 PM; stale: live fetch failed on 11-Dec-2026 02:17 PM, showing last known rate from 11-Dec-2026 12:15 PM; stale: live fetch failed on 11-Dec-2026 12:15 PM, showing last known rate from 11-Dec-2026 10:19 AM; stale: live fetch failed on 11-Dec-2026 10:19 AM, showing last known rate from 10-Dec-2026 10:42 PM; converted from per-10g",
       "scope": "city"
     },
     {
