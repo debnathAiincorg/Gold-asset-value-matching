@@ -1,10 +1,10 @@
 {
-  "timestamp": "14-Dec-2026 11:27 PM",
+  "timestamp": "15-Dec-2026 10:19 AM",
   "sources": [
     {
       "name": "Tanishq",
       "rate_per_gram": 11825,
-      "note": "stale: live fetch failed on 14-Dec-2026 11:27 PM, showing last known rate from 14-Dec-2026 04:16 PM",
+      "note": "stale: live fetch failed on 15-Dec-2026 10:19 AM, showing last known rate from 14-Dec-2026 11:27 PM; stale: live fetch failed on 14-Dec-2026 11:27 PM, showing last known rate from 14-Dec-2026 04:16 PM",
       "scope": "national"
     },
     {
@@ -15,19 +15,19 @@
     },
     {
       "name": "Times of India",
-      "rate_per_gram": 11775,
+      "rate_per_gram": 11774,
       "note": null,
       "scope": "city"
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11775,
+      "rate_per_gram": 11725,
       "note": null,
       "scope": "city"
     },
     {
       "name": "GoldPriceIndia",
-      "rate_per_gram": 11970,
+      "rate_per_gram": 11886,
       "note": "not genuinely city-specific -- identical on Kolkata/Mumbai/Chennai pages",
       "scope": "city"
     }
