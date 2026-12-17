@@ -4,5 +4,5 @@
   "weight_grams": 1,
   "rate_inr": 11760,
   "is_stale": true,
-  "stale_reason": "Live fetch failed on 2026-12-16; showing last known rate from 2026-12-16"
+  "stale_reason": "Live fetch failed on 2026-12-17; showing last known rate from 2026-12-16"
 }
