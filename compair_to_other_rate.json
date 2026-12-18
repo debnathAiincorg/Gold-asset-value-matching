@@ -1,5 +1,5 @@
 {
-  "timestamp": "17-Dec-2026 04:17 PM",
+  "timestamp": "18-Dec-2026 10:16 AM",
   "sources": [
     {
       "name": "Tanishq",
@@ -21,13 +21,13 @@
     },
     {
       "name": "Goodreturns",
-      "rate_per_gram": 11700,
+      "rate_per_gram": 11675,
       "note": null,
       "scope": "city"
     },
     {
       "name": "GoldPriceIndia",
-      "rate_per_gram": 11814,
+      "rate_per_gram": 11812,
       "note": "not genuinely city-specific -- identical on Kolkata/Mumbai/Chennai pages",
       "scope": "city"
     }
