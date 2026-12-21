@@ -1,9 +1,9 @@
 {
-  "timestamp": "21-Dec-2026 12:18 PM",
+  "timestamp": "21-Dec-2026 02:18 PM",
   "sources": [
     {
       "name": "Tanishq",
-      "rate_per_gram": 11735,
+      "rate_per_gram": 11695,
       "note": null,
       "scope": "national"
     },
@@ -16,7 +16,7 @@
     {
       "name": "Times of India",
       "rate_per_gram": 11685,
-      "note": "stale: live fetch failed on 21-Dec-2026 12:18 PM, showing last known rate from 21-Dec-2026 10:18 AM; stale: live fetch failed on 21-Dec-2026 10:18 AM, showing last known rate from 20-Dec-2026 04:19 PM; stale: live fetch failed on 20-Dec-2026 04:19 PM, showing last known rate from 20-Dec-2026 02:18 PM; stale: live fetch failed on 20-Dec-2026 02:18 PM, showing last known rate from 20-Dec-2026 02:14 PM; stale: live fetch failed on 20-Dec-2026 02:14 PM, showing last known rate from 20-Dec-2026 12:19 PM; stale: live fetch failed on 20-Dec-2026 12:19 PM, showing last known rate from 20-Dec-2026 10:18 AM; stale: live fetch failed on 20-Dec-2026 10:18 AM, showing last known rate from 19-Dec-2026 04:19 PM; stale: live fetch failed on 19-Dec-2026 04:19 PM, showing last known rate from 19-Dec-2026 02:18 PM",
+      "note": "stale: live fetch failed on 21-Dec-2026 02:18 PM, showing last known rate from 21-Dec-2026 12:18 PM; stale: live fetch failed on 21-Dec-2026 12:18 PM, showing last known rate from 21-Dec-2026 10:18 AM; stale: live fetch failed on 21-Dec-2026 10:18 AM, showing last known rate from 20-Dec-2026 04:19 PM; stale: live fetch failed on 20-Dec-2026 04:19 PM, showing last known rate from 20-Dec-2026 02:18 PM; stale: live fetch failed on 20-Dec-2026 02:18 PM, showing last known rate from 20-Dec-2026 02:14 PM; stale: live fetch failed on 20-Dec-2026 02:14 PM, showing last known rate from 20-Dec-2026 12:19 PM; stale: live fetch failed on 20-Dec-2026 12:19 PM, showing last known rate from 20-Dec-2026 10:18 AM; stale: live fetch failed on 20-Dec-2026 10:18 AM, showing last known rate from 19-Dec-2026 04:19 PM; stale: live fetch failed on 19-Dec-2026 04:19 PM, showing last known rate from 19-Dec-2026 02:18 PM",
       "scope": "city"
     },
     {
